@@ -35,5 +35,6 @@ Website portfolio pribadi yang menampilkan profil singkat, keahlian di bidang pe
 | 2026-12-29 | Claude | Meta description dan favicon                           | File SVG inisial, snippet meta dan link             |
 | 2026-12-29 | Claude | Autocomplete pada form                                 | Atribut autocomplete di input dan textarea          |
 | 2026-12-29 | Claude | Rename folder dan gambar ke huruf kecil                | Perintah git mv                                     |
+| 2026-12-29 | Claude | Kompres gambar proyek                                  | Saran pengaturan Squoosh                            |
 
 ## Bonus yang diklaim
