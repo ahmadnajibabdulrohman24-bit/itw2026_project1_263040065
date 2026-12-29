@@ -37,6 +37,7 @@ Website portfolio pribadi yang menampilkan profil singkat, keahlian di bidang pe
 | 2026-12-29 | Claude | Rename folder dan gambar ke huruf kecil                | Perintah git mv                                     |
 | 2026-12-29 | Claude | Kompres gambar proyek                                  | Saran pengaturan Squoosh                            |
 | 2026-12-29 | Claude | Merapikan README                                       | Format bagian Desain dan link Live                  |
+| 2026-12-29 | Claude | Reduced motion dan komentar CSS                        | Teks komentar dan snippet media query               |
 
 ## Bonus yang diklaim
 
