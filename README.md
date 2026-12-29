@@ -33,5 +33,6 @@ Website portfolio pribadi yang menampilkan profil singkat, keahlian di bidang pe
 | 2026-12-29 | Claude | Hover pada link navigasi                               | Snippet transition dan :hover                       |
 | 2026-12-29 | Claude | Perbaiki transisi skill card                           | Ganti variabel di border-color                      |
 | 2026-12-29 | Claude | Meta description dan favicon                           | File SVG inisial, snippet meta dan link             |
+| 2026-12-29 | Claude | Autocomplete pada form                                 | Atribut autocomplete di input dan textarea          |
 
 ## Bonus yang diklaim
