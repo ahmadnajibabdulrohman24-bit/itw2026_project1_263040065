@@ -6,28 +6,32 @@
 - Live : https://github.com/ahmadnajibabdulrohman24-bit/itw2026_project1_263040065
 
 ## Deskripsi
+
 Website portfolio pribadi yang menampilkan profil singkat, keahlian di bidang pengembangan web (HTML & CSS), serta daftar karya dan proyek yang pernah dibuat. Dibangun menggunakan HTML5 semantik dan CSS3 murni dengan pendekatan mobile-first tanpa JavaScript.
 
 ## Desain
 
-- Palet warna :  Midnight Black (#0B1120) sebagai latar utama agar nyaman dipandang dan terkesan profesional, Electric Blue (#3B82F6) sebagai warna utama elemen interaktif, dan aksen Oranye (#F97316) untuk menonjolkan tombol aksi (CTA) utama.
+- Palet warna : Midnight Black (#0B1120) sebagai latar utama agar nyaman dipandang dan terkesan profesional, Electric Blue (#3B82F6) sebagai warna utama elemen interaktif, dan aksen Oranye (#F97316) untuk menonjolkan tombol aksi (CTA) utama.
 - Font :
 
 ## Kredit aset
 
-- Foto hero oleh .... dari
+- Foto profil: foto pribadi Ahmad Najib Abdulrohman
+- Favicon: SVG inisial "AN", dibuat dengan bantuan Claude
+- Gambar proyek: screenshot latihan kelas buatan sendiri
 
 ## AI Log
 
-| Tanggal    | Tool   | Untuk apa              | Yang saya ambil                       |
-| ---------- | ------ | ---------------------- | ------------------------------------- |
-| 2026-12-08 | Gemini | send code color in web | kode warna yang bagus buat portofolio |
+| Tanggal    | Tool   | Untuk apa                                              | Yang saya ambil                                     |
+| ---------- | ------ | ------------------------------------------------------ | --------------------------------------------------- |
+| 2026-12-08 | Gemini | send code color in web                                 | kode warna yang bagus buat portofolio               |
 | 2026-12-08 | Gemini | Menyusun prompt belajar & merapikan struktur README.md | Format README sesuai spesifikasi dan panduan prompt |
-| 2026-12-29 | Claude | Review kode dan snippet foto hero | Daftar perbaikan, snippet img dan CSS-nya |
-| 2026-12-29 | Claude | Menambah email dan link GitHub di Contact | Snippet link mailto dan margin |
-| 2026-12-29 | Claude | Animasi masuk di hero | Snippet @keyframes, saya pahami |
-| 2026-12-29 | Claude | Transisi menu hamburger | Snippet max-height dan opacity |
-| 2026-12-29 | Claude | Hover pada link navigasi | Snippet transition dan :hover |
-| 2026-12-29 | Claude | Perbaiki transisi skill card | Ganti variabel di border-color |
+| 2026-12-29 | Claude | Review kode dan snippet foto hero                      | Daftar perbaikan, snippet img dan CSS-nya           |
+| 2026-12-29 | Claude | Menambah email dan link GitHub di Contact              | Snippet link mailto dan margin                      |
+| 2026-12-29 | Claude | Animasi masuk di hero                                  | Snippet @keyframes, saya pahami                     |
+| 2026-12-29 | Claude | Transisi menu hamburger                                | Snippet max-height dan opacity                      |
+| 2026-12-29 | Claude | Hover pada link navigasi                               | Snippet transition dan :hover                       |
+| 2026-12-29 | Claude | Perbaiki transisi skill card                           | Ganti variabel di border-color                      |
+| 2026-12-29 | Claude | Meta description dan favicon                           | File SVG inisial, snippet meta dan link             |
 
 ## Bonus yang diklaim
