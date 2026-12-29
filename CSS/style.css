@@ -121,6 +121,14 @@ ul{
     margin: 0 auto;
 }
 
+.hero-photo{
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
 .hero-eyebrow{
     color: var(--color-primary-light);
     text-transform: uppercase;
