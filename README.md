@@ -24,5 +24,8 @@ Website portfolio pribadi yang menampilkan profil singkat, keahlian di bidang pe
 | 2026-12-08 | Gemini | send code color in web | kode warna yang bagus buat portofolio |
 | 2026-12-08 | Gemini | Menyusun prompt belajar & merapikan struktur README.md | Format README sesuai spesifikasi dan panduan prompt |
 | 2026-12-29 | Claude | Review kode dan snippet foto hero | Daftar perbaikan, snippet img dan CSS-nya |
+| 2026-12-29 | Claude | Menambah email dan link GitHub di Contact | Snippet link mailto dan margin |
+| 2026-12-29 | Claude | Animasi masuk di hero | Snippet @keyframes, saya pahami |
+| 2026-12-29 | Claude | Transisi menu hamburger | Snippet max-height dan opacity |
 
 ## Bonus yang diklaim

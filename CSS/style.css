@@ -77,14 +77,19 @@ ul{
     color: var(--color-primary-light);
 }
 
-.nav-list{
-    display: none;
+.nav-list {
     flex-basis: 100%;
-    padding-top: 1rem;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transition: max-height 300ms ease, opacity 300ms ease, visibility 300ms;
 }
 
 .nav-toggle:checked ~ .nav-list{
-    display: block;
+    max-height: 300px;
+    opacity: 1;
+    visibility: visible;
 }
 
 .nav-link{
@@ -102,6 +107,10 @@ ul{
         flex-basis: auto;
         gap: 1.5rem;
         padding-top: 0;
+        max-height: none;
+        opacity: 0;
+        visibility: visible;
+        visibility: visible;
     }
 
     .nav-link{
@@ -119,6 +128,18 @@ ul{
 .hero-content{
     max-width: 720px;
     margin: 0 auto;
+    animation: muncul 800ms ease both;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .hero-photo{
