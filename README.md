@@ -3,7 +3,7 @@
 - Nama : Ahmad Najib Abdulrohman
 - NIM : 263040065
 - Kelas : B
-- Live : https://github.com/ahmadnajibabdulrohman24-bit/itw2026_project1_263040065
+- Live : https://ahmadnajibabdulrohman24-bit.github.io/itw2026_project1_263040065/
 
 ## Deskripsi
 
@@ -11,8 +11,8 @@ Website portfolio pribadi yang menampilkan profil singkat, keahlian di bidang pe
 
 ## Desain
 
-- Palet warna : Midnight Black (#0B1120) sebagai latar utama agar nyaman dipandang dan terkesan profesional, Electric Blue (#3B82F6) sebagai warna utama elemen interaktif, dan aksen Oranye (#F97316) untuk menonjolkan tombol aksi (CTA) utama.
-- Font :
+- Palet warna : #0B0F1A (latar gelap, nyaman dibaca), #3D7BFF (biru untuk elemen interaktif), #FF8A1F (oranye untuk tombol utama dan hover)
+- Font : system-ui, Segoe UI, Roboto (bawaan perangkat, jadi cepat dimuat dan mudah dibaca)
 
 ## Kredit aset
 
@@ -36,5 +36,8 @@ Website portfolio pribadi yang menampilkan profil singkat, keahlian di bidang pe
 | 2026-12-29 | Claude | Autocomplete pada form                                 | Atribut autocomplete di input dan textarea          |
 | 2026-12-29 | Claude | Rename folder dan gambar ke huruf kecil                | Perintah git mv                                     |
 | 2026-12-29 | Claude | Kompres gambar proyek                                  | Saran pengaturan Squoosh                            |
+| 2026-12-29 | Claude | Merapikan README                                       | Format bagian Desain dan link Live                  |
 
 ## Bonus yang diklaim
+
+- Tidak ada
