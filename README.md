@@ -27,5 +27,7 @@ Website portfolio pribadi yang menampilkan profil singkat, keahlian di bidang pe
 | 2026-12-29 | Claude | Menambah email dan link GitHub di Contact | Snippet link mailto dan margin |
 | 2026-12-29 | Claude | Animasi masuk di hero | Snippet @keyframes, saya pahami |
 | 2026-12-29 | Claude | Transisi menu hamburger | Snippet max-height dan opacity |
+| 2026-12-29 | Claude | Hover pada link navigasi | Snippet transition dan :hover |
+| 2026-12-29 | Claude | Perbaiki transisi skill card | Ganti variabel di border-color |
 
 ## Bonus yang diklaim
